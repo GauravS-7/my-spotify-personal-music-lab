@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal Spotify data
+spotify_music.db
+tracks_master.csv
+playlist_tracks.csv
+playlists.csv
+saved_library.csv
+build_summary.json
+data_dictionary.json
